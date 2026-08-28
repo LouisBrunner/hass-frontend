@@ -73,7 +73,7 @@ export class HaFormExpandable extends LitElement implements HaFormElement {
 
     return this.computeLabel(schema, data, {
       ...options,
-      path: [...(options?.path || []), this.schema.name],
+      path: [this.schema.name, ...(options?.path || [])],
     });
   };
 
@@ -85,7 +85,7 @@ export class HaFormExpandable extends LitElement implements HaFormElement {
 
     return this.computeHelper(schema, {
       ...options,
-      path: [...(options?.path || []), this.schema.name],
+      path: [this.schema.name, ...(options?.path || [])],
     });
   };
 
